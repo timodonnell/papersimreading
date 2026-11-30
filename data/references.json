@@ -1,5 +1,31 @@
 [
   {
+    "title": "RumiFold: Teaching an LLM to Natively Fold Proteins and Reason About Their Function",
+    "authors": [
+      "Kevin Lu",
+      "David Bau",
+      "Wengong Jin"
+    ],
+    "journal": "arXiv",
+    "published": "2026-11-22",
+    "abstract": "Can we teach a general-purpose language model to fold proteins? And if so, what does learning to fold enable beyond structure prediction itself? We introduce RumiFold, a pretrained chat model that learns to predict protein structures directly from its own hidden states. RumiFold processes proteins through repeated folding passes, then uses these folded representations to answer questions in natural language. It achieves folding accuracy comparable to dedicated single-representation models such as SimpleFold, alongside state-of-the-art performance on Gene Ontology protein function prediction and free-text function description. We find that folding pretraining organizes the model's hidden states around protein function, creating an internal per-residue workspace that is biologically grounded. Causal interventions show that this folded workspace links structure and language when RumiFold predicts function, providing rich representations for biomolecular reasoning. We see RumiFold as a step toward native biomolecular intelligence: where protein-based computations and language-based reasoning become integrated capabilities of general-purpose language models. Code, data, and models are available at: https://rumifold.baulab.info",
+    "doi": "",
+    "arxiv_id": "2611.29444",
+    "extraction": "arxiv",
+    "id": "6c98dbf5f2ecb915",
+    "file": "2611.29444v1.pdf",
+    "file_sha256": "6c98dbf5f2ecb915a8a44c1bafaadaa79cd449fbf12cb70b95ead89f522cf8b1",
+    "file_size": 3919189,
+    "file_mtime": 1796048558,
+    "added_at": "2026-11-30T15:00:08Z",
+    "links_v": 2,
+    "doi_url": "",
+    "pdf_url": "https://arxiv.org/abs/2611.29444",
+    "pdf_url_kind": "arxiv",
+    "html_v": 2,
+    "html_url": ""
+  },
+  {
     "title": "Kimi K2.5: Visual Agentic Intelligence",
     "authors": [
       "Kimi Team",
