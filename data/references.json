@@ -1,5 +1,33 @@
 [
   {
+    "title": "Trajectory Bellman Residual Minimization: A Simple Value-Based Method for LLM Reasoning",
+    "authors": [
+      "Yurun Yuan",
+      "Fan Chen",
+      "Zeyu Jia",
+      "Alexander Rakhlin",
+      "Tengyang Xie"
+    ],
+    "journal": "Advances in Neural Information Processing Systems 38",
+    "published": "2025",
+    "abstract": "Policy-based methods currently dominate reinforcement learning (RL) pipelines for large language model (LLM) reasoning, leaving value-based approaches largely unexplored. We revisit the classical paradigm of Bellman Residual Minimization and introduce Trajectory Bellman Residual Minimization (TBRM), an algorithm that naturally adapts this idea to LLMs, yielding a simple yet effective off-policy algorithm that optimizes a single trajectory-level Bellman objective using the model’s own logits as Q-values. TBRM removes the need for critics, importance-sampling ratios, or clipping, and can operate with only one rollout per prompt. We prove convergence to the near-optimal KL-regularized policy from arbitrary off-policy data via an improved change-of-trajectory-measure analysis. Experiments on standard mathematical-reasoning benchmarks show that TBRM matches or surpasses policy-based baselines, like PPO and GRPO, with comparable or lower computational and memory overhead. Our results indicate that value-based RL might be a principled and efficient alternative for enhancing reasoning capabilities in LLMs. The codebase for TBRM is publicly available at https://github.com/rlx-lab/TBRM.",
+    "doi": "10.52202/085713-3900",
+    "arxiv_id": "",
+    "extraction": "crossref-title",
+    "id": "1614fe3c16418f01",
+    "file": "2505.15311v2.pdf",
+    "file_sha256": "1614fe3c16418f01a1ff46e91299ba46849d6ce6fb548030a252225cff68925f",
+    "file_size": 1135814,
+    "file_mtime": 1796163407,
+    "added_at": "2026-12-01T23:00:10Z",
+    "links_v": 2,
+    "doi_url": "https://doi.org/10.52202/085713-3900",
+    "pdf_url": "https://doi.org/10.52202/085713-3900",
+    "pdf_url_kind": "oa",
+    "html_v": 2,
+    "html_url": ""
+  },
+  {
     "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
     "authors": [
       "Giulio Starace",
